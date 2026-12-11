@@ -1,0 +1,3 @@
+Enviado ao Make em 2026-12-11 08:05:57 (America/Fortaleza)
+Tipo: carrossel, 5 imagens
+Resposta do Make: HTTP 200 - Accepted
